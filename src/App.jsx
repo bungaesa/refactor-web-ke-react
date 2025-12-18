@@ -1,5 +1,13 @@
 import Home from "./pages/Home";
+import CarDetail from "./pages/CarDetail";
+import { Routes, Route } from "react-router-dom";
+
 
 export default function App() {
-  return <Home />;
+  return (
+    <Routes>
+      <Route path="/" element={<Home />} />
+      <Route path="/detail/:slug" element={<CarDetail />}/>
+    </Routes>
+  );
 }

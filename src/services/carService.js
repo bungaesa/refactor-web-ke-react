@@ -6,3 +6,10 @@ export const getCarModels = async () => {
   );
   return res.data.data;
 };
+
+export const getCarDetail = async (slug) => {
+  const res = await axios.get(
+    `https://server.rentalmobilosborn.com/api/v1/car-models/public/${slug}`
+  );
+  return res.data.data;
+};

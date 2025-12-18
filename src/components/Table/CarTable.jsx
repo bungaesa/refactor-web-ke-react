@@ -1,3 +1,5 @@
+import { formatCurrency } from "../utils/currency";
+
 export default function CarTable({ cars, handleSewa }) {
     return (
         <div className="table-wrapper">
@@ -15,7 +17,7 @@ export default function CarTable({ cars, handleSewa }) {
                             <tr key={car.id}>
                                 <td>{i + 1}</td>
                                 <td>{car.model} {car.CarBrands.brand}</td>
-                                <td>Rp {car.pricePerDay.toLocaleString()}/days</td>
+                                <td>{formatCurrency(car.pricePerDay)}/days</td>
                                 <td>
                                 <button className="btn-sewa" onClick={() => handleSewa(car)}>Sewa</button>
                                 </td>
